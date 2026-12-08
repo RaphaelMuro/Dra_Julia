@@ -1,0 +1,23 @@
+.documento {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--espaco-5) var(--margem) var(--espaco-6);
+}
+
+.documento h1 {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  color: var(--vinho-escuro);
+}
+
+.documento h2 {
+  margin-top: var(--espaco-4);
+  font-size: 1.5rem;
+}
+
+.documento p {
+  margin-top: var(--espaco-2);
+}
+
+.documento-data {
+  color: var(--tinta-suave);
+}
