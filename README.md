@@ -32,10 +32,6 @@ Adaptada de um componente React (`CardDeal`) para JavaScript puro, sem dependên
 - **Fontes:** o nome em letra cursiva (Pinyon Script) lembra o colar com o nome que ela usa. Gilda Display nos títulos e Hanken Grotesk no texto.
 - **Retrato:** a moldura oval com fio dourado lembra o espelho de pérolas do consultório.
 
-## Onde está publicado
-
-O site está no GitHub Pages, em https://raphaelmuro.github.io/Dra_Julia/. O GitHub Pages não lê o arquivo `_headers`, então os cabeçalhos de segurança (CSP, HSTS etc.) só passam a valer se o site for movido para Netlify ou Cloudflare Pages. O HTTPS já vem ativo no GitHub Pages.
-
 ## Ver no computador
 
 ```
